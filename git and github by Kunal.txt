@@ -15,6 +15,9 @@ GIT
     - git add . - too add everything in the current git folder to the repository\
 
     - git commit -m "added test1.txt in kunal_git folder"
+    - git restore . - to restore all the changes or files modified in the repository (it restores all the files to the previous commit)
+    - git reset 7fc112541949a33b2ffa1ae6df6831ee0dce9605 - resets the repository as it was in that day and time corresponding to 7fc112541949a33b2ffa1ae6df6831ee0dce9605
+
 
     - git log - shows all changes made
     - git stash - rather than commit , stores files in the backstage
