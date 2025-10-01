@@ -25,6 +25,13 @@ GIT
     - git stash clear - clears the stashed file (clearing all the ppl in the backstage)
     - git stash show  - shows all the stashed files
     
-    27:23
+    26:23
+
+
+
+        GIT HUB 
+
+    - GitHub is an online platform for hosting and collaborating on code projects.
+It is built around a technology called Git, but adds a layer of social networking and collaboration tools that turn individual version control into a team workflow.
 
     
