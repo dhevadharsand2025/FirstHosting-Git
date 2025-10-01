@@ -1,0 +1,27 @@
+
+            Git and Github by Kunal
+
+GIT
+    -Git is meant for version cntrl
+
+
+    commands: 
+    - git init - to initialize the empty git repository
+    - ls -a - to see hidden files inside a folder
+    - ls .git- to see all the hidden files inside .git folder
+    - git status - to check the status of a folder
+
+    - git add <filename> - to add the filename file to the repository
+    - git add . - too add everything in the current git folder to the repository\
+
+    - git commit -m "added test1.txt in kunal_git folder"
+
+    - git log - shows all changes made
+    - git stash - rather than commit , stores files in the backstage
+    - git stash pop - takes the bakstaged files into the front
+    - git stash clear - clears the stashed file (clearing all the ppl in the backstage)
+    - git stash show  - shows all the stashed files
+    
+    27:23
+
+    
